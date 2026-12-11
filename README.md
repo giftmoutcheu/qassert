@@ -47,7 +47,7 @@ qassert/
 ├── requirements.txt              # Frozen Python dependencies (Qiskit, Qiskit Aer)
 └── src/
     ├── runner.py                 # CLI runner: loads QASM, tags barrier, simulates, and reports ER
-    ├── qassert/
+    ├── swapper/
     │   └── swap.py               # apply_swap_assertion(): builds the Prepare-Swap-Uncompute-Measure circuit
     └── benchmarks/
         ├── clean/                # Original QASMBench programs (OpenQASM 2.0)
